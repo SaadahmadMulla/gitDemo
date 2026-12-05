@@ -4,13 +4,13 @@ public class Test1 {
 	
 	public static void main(String[] args) {
 		
-		String hungry = "Yes";
+		String hungry = "Yup";
 		
-		if(hungry=="Yes") {
+		if(hungry=="Yup") {
 			System.out.println("Eat the hamburger...");
 		}
 		else {
-			System.out.println("Ok then eat later...");
+			System.out.println("Ok then strave and die...");
 		}
 		
 		
