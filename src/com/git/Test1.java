@@ -10,7 +10,7 @@ public class Test1 {
 			System.out.println("Eat the hamburger...");
 		}
 		else {
-			System.out.println("Ok then starve and die");
+			System.out.println("Ok then strave and die...");
 		}
 		
 		
